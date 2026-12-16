@@ -7,11 +7,11 @@
   <project remote="origin" name="realme_GT5_GT5240W-AndroidB-common-source" path="kernel_platform/common" revision="master">
     <linkfile dest="kernel_platform/.source_date_epoch_dir" src="."/>
   </project>
-  <project remote="origin" name="realme_GT5_GT5240W-AndroidB-kernel-source" path="kernel_platform/msm-kernel" revision="master">
+  <project remote="origin" name="realme_GT5-AndroidT-kernel-source" path="kernel_platform/msm-kernel" revision="master">
     <linkfile dest="kernel_platform/WORKSPACE" src="bazel.WORKSPACE"/>
     <linkfile dest="kernel_platform/build_with_bazel.py" src="build_with_bazel.py"/>
   </project>
-  <project remote="origin" name="realme_GT5_GT5240W-AndroidB-vendor-source" path="./" revision="master"/>
+  <project remote="origin" name="realme_GT5-AndroidT-vendor-source" path="./" revision="master"/>
   <project remote="clo-la" name="kernel/prebuilts/build-tools" path="kernel_platform/prebuilts/kernel-build-tools" revision="a27755ba41db8a1487c7d2ac7d0da22ec5e593c7" upstream="refs/heads/ks-kernel.lnx.2.0.r1-rel">
     <linkfile dest="kernel_platform/build/prebuilts/kernel-build-tools" src="."/>
   </project>
